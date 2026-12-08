@@ -32,7 +32,7 @@ It’s a perfect opportunity to hone your coding skills and share the joy of pro
 | 🎅 [2023](2023) |    2/25    |  4⭐   | Python 🐍 |
 | 🎅 [2024](2024) |   11/25    |  22⭐  | Python 🐍 |
 | 🎅 [2025](2025) |    7/12    |  14⭐  | Python 🐍 |
-| 🎅 [2026](2026) |    1/12    |  2⭐   | Python 🐍 |
+| 🎅 [2026](2026) |    2/12    |  4⭐   | Python 🐍 |
 
 **Note:**<br>
 *The execution times provided in each repository are based on my specific inputs.<br>
