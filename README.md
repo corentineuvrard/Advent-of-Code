@@ -10,7 +10,7 @@ It's a festive tradition that combines learning, fun, and programming excellence
 
 ### ✨ About Advent of Code
 
-Advent of Code is an annual event featuring 25 programming puzzles, one for each day leading up to Christmas.<br>
+Advent of Code is an annual event featuring daily programming puzzles released in the run-up to Christmas: 25 per year until 2024, and 12 since 2025.<br>
 Challenges range from algorithmic exercises to decoding real-world problems — all wrapped in delightful,
 holiday-themed stories.
 
