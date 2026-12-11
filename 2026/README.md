@@ -11,14 +11,14 @@
 |  3  |     Foggy Forest     | [day03.py](Day03/day03.py) | 0.000299 s | 0.005656 s | 0.174265 s |  ⭐⭐   |
 |  4  |    Perilous Pier     | [day04.py](Day04/day04.py) | 0.001104 s | 0.005149 s | 0.007037 s |  ⭐⭐   |
 |  5  |   Rhythmic Factory   | [day05.py](Day05/day05.py) | 0.000173 s | 0.000065 s | 0.180006 s |  ⭐⭐   |
-|  6  |  Obscured Airfield   |                            |            |            |            |       |
+|  6  |  Obscured Airfield   | [day06.py](Day06/day06.py) | 0.003804 s | 0.000493 s | 0.000861 s |  ⭐⭐   |
 |  7  |      Lava Flows      |                            |            |            |            |       |
 |  8  |      Word Pass       |                            |            |            |            |       |
 |  9  |   Peaceful Parlor    |                            |            |            |            |       |
 | 10  |                      |                            |            |            |            |       |
 | 11  |                      |                            |            |            |            |       |
 | 12  |                      |                            |            |            |            |       |
-|     |                      |                            |            |            |            |  10⭐  |
+|     |                      |                            |            |            |            |  12⭐  |
 
 </div>
 
